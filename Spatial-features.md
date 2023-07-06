@@ -1,4 +1,4 @@
-# Dissimilitude Index
+## Dissimilitude Index
 
 * `UrbanFeatures` class allows to instantiate city objects to describe them based on aspects such as attributes discontinuity over space:
 
