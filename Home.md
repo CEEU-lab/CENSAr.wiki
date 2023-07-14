@@ -1,1 +1,1 @@
-Welcome to the CENSAr wiki!
+CENSAr is a project under development that aims to provide a group of tools usable to draw urban profiles using raster and vector data. Calculate spectral indexes and combine their results with census spatial data to understand environmental and demographics of cities.
